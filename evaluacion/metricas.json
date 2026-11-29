@@ -1,0 +1,70 @@
+{
+  "dataset_filas": 1000000,
+  "particiones": {
+    "entrenamiento": 180000,
+    "validacion": 45000,
+    "calibracion": 45000,
+    "prueba": 30000
+  },
+  "sklearn": "1.8.0",
+  "configuraciones": {
+    "riesgo": "balanced",
+    "estrategia": "profundidad=14, peso=None",
+    "arbol_regresion": "profundidad=14",
+    "gradient": "hojas=15"
+  },
+  "metricas": {
+    "riesgo": {
+      "accuracy": 0.7869666666666667,
+      "f1_macro": 0.5932112275277801,
+      "log_loss": 0.5273786354535005,
+      "accuracy_base_mayoritaria": 0.662,
+      "recall_por_clase": {
+        "bajo": 0.943202416918429,
+        "medio": 0.11916154021417179,
+        "alto": 0.7570857242218745
+      },
+      "f1_macro_sin_calibrar": 0.6482551949072456
+    },
+    "estrategia": {
+      "accuracy": 0.7273666666666667,
+      "f1_macro": 0.5332134180674828,
+      "log_loss": 0.7191911922464895,
+      "accuracy_base_mayoritaria": 0.46613333333333334,
+      "recall_por_clase": {
+        "campana_de_promocion": 0.9888443935926774,
+        "convertir_interes_en_visitas": 0.7607215793056501,
+        "monitoreo_y_promocion_selectiva": 0.30052403736614264,
+        "control_aforo_y_refuerzo_operativo": 0.31560773480662985,
+        "reservaciones_y_limite_de_aforo": 0.37613293051359514,
+        "promover_destinos_alternativos": 0.43159257660768235
+      },
+      "f1_macro_sin_calibrar": 0.523921440497913
+    },
+    "arbol_regresion": {
+      "mae_presion_pp": 18.75978570109286,
+      "rmse_presion_pp": 31.197707752255415,
+      "r2_presion": 0.5784334001904259,
+      "mae_visitantes": 1601.1209333333334,
+      "r2_visitantes": 0.7602237472871611
+    },
+    "gradient": {
+      "mae_presion_pp": 17.9190055462857,
+      "rmse_presion_pp": 30.132705206880985,
+      "r2_presion": 0.6067243389595649,
+      "mae_visitantes": 1531.5241,
+      "r2_visitantes": 0.7687690319305748
+    },
+    "referencia_persistencia": {
+      "mae_presion_pp": 24.036027666666666,
+      "mae_visitantes": 1956.8364333333334
+    },
+    "monte_carlo": {
+      "cobertura_intervalo_95": 0.9493666666666667,
+      "brier_sobrecapacidad": 0.07035301182092618,
+      "frecuencia_observada_sobrecapacidad": 0.13826666666666668,
+      "prob_media_sobrecapacidad": 0.13621682917287245
+    }
+  },
+  "aviso": "Datos sintéticos: resultados no validados con observaciones turísticas reales."
+}

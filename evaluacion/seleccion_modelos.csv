@@ -1,0 +1,15 @@
+modelo,configuracion,metrica,valor
+Regresión logística,None,F1 macro validación,0.618094900151137
+Regresión logística,balanced,F1 macro validación,0.6521520579779948
+Árbol de decisión,"profundidad=6, peso=None",F1 macro validación,0.5004431592558077
+Árbol de decisión,"profundidad=6, peso=balanced",F1 macro validación,0.47544102704701635
+Árbol de decisión,"profundidad=10, peso=None",F1 macro validación,0.5194350858647393
+Árbol de decisión,"profundidad=10, peso=balanced",F1 macro validación,0.5107741072568736
+Árbol de decisión,"profundidad=14, peso=None",F1 macro validación,0.5239393866273284
+Árbol de decisión,"profundidad=14, peso=balanced",F1 macro validación,0.5132134710959849
+Árbol de regresión,profundidad=6,RMSE presión validación,32.4090047095529
+Árbol de regresión,profundidad=10,RMSE presión validación,31.2291169233108
+Árbol de regresión,profundidad=14,RMSE presión validación,31.02521314907351
+Gradient Boosting,hojas=15,RMSE presión validación,29.9584554664149
+Gradient Boosting,hojas=31,RMSE presión validación,29.973690632639943
+Gradient Boosting,hojas=63,RMSE presión validación,29.995117838007754
